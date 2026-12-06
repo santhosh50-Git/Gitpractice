@@ -1,2 +1,2 @@
-n = 5
-print(n)
+a = 5
+print(a)
